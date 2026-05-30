@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bistro Royal</title>
+    <link rel="icon" type="image/png" href="img/fabicon.jpeg" class="fabicon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="Bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- ── NAVBAR ── -->
+    <nav class="royal-nav" id="royalNav">
+        <a href="#" class="nav-brand">
+            <img src="./img/logo.png" alt="Bistro Royal" class="nav-logo">
+            <span class="nav-title">Bistro <em style="color:var(--gold); font-style:italic;">Royal</em></span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <button class="nav-reserve">Reserve a Table</button>
+
+        <button class="nav-hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close" onclick="toggleMenu()">✕</button>
+        <a href="#" onclick="toggleMenu()">Home</a>
+        <a href="#" onclick="toggleMenu()">Menu</a>
+        <a href="#" onclick="toggleMenu()">About</a>
+        <a href="#" onclick="toggleMenu()">Gallery</a>
+        <a href="#" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <!-- ── Animation ── -->
+    <section class="hero-section">
+        <!-- Slides (uses your existing images) -->
+        <div class="hero-slide active" id="slide-0">
+            <img src="img/slide1.jpeg" alt="Bistro Royal Ambience">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-slide" id="slide-1">
+            <img src="img/slider2.jpeg" alt="Fine Dining">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-slide" id="slide-2">
+            <img src="img/slider3.jpeg" alt="Signature Dishes">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <p class="hero-tag">✦ Est. 2010 · Dubai, UAE ✦</p>
+            <h1 class="hero-title">Where Luxury<br>Meets <em>Flavour</em></h1>
+            <p class="hero-subtitle">An Unforgettable Fine Dining Experience</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-gold">Reserve a Table</a>
+                <a href="#" class="btn-outline-gold">Explore Menu</a>
+            </div>
+        </div>
+
+        <div class="hero-dots">
+            <div class="hero-dot active" onclick="goToSlide(0)"></div>
+            <div class="hero-dot" onclick="goToSlide(1)"></div>
+            <div class="hero-dot" onclick="goToSlide(2)"></div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center g-0">
+                <div class="col-lg-5 reveal">
+                    <div class="about-img-wrap">
+                        <div class="about-img-frame"></div>
+                        <img src="img/img4.jpeg" alt="Restaurant Interior">
+                        <div class="about-badge">
+                            <span class="est">Est.</span>
+                            <span class="year">2010</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 reveal reveal-delay-1">
+                    <div class="about-text">
+                        <span class="section-tag">Our Story</span>
+                        <h2 class="section-title">A Legacy of <em>Culinary Excellence</em></h2>
+                        <div class="gold-divider" style="justify-content:flex-start; margin: 20px 0 28px;">
+                            <div style="width:60px; height:1px; background:var(--gold); opacity:0.6;"></div>
+                        </div>
+                        <p>Nestled in the heart of Dubai, Bistro Royal has redefined fine dining since 2010. Our philosophy is simple — exceptional ingredients, masterful preparation, and an atmosphere that transports you beyond the ordinary.</p>
+                        <p>Every dish is a carefully composed story. From our hand-selected seasonal produce to our award-winning wine cellar, no detail is too small, no flavour left to chance.</p>
+                        <div class="about-stats">
+                            <div>
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Years of Excellence</div>
+                            </div>
+                            <div>
+                                <div class="stat-number">40+</div>
+                                <div class="stat-label">Signature Dishes</div>
+                            </div>
+                            <div>
+                                <div class="stat-number">3</div>
+                                <div class="stat-label">Awards Won</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── MENU CARDS ── -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Culinary Journeys</span>
+                <h2 class="section-title">Our Signature <em>Collections</em></h2>
+                <div class="gold-divider" style="margin-top: 20px;">
+                    <span>✦</span>
+                </div>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4 reveal">
+                    <div class="menu-card">
+                        <img src="img/slide1.jpeg" alt="Starters">
+                        <div class="menu-card-overlay"></div>
+                        <div class="menu-card-body">
+                            <p class="menu-card-tag">Starters</p>
+                            <h3 class="menu-card-title">Garden to Table</h3>
+                            <p class="menu-card-desc">Hand-picked seasonal produce crafted into delicate starters that awaken your palate.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-1">
+                    <div class="menu-card">
+                        <img src="img/slider2.jpeg" alt="Mains">
+                        <div class="menu-card-overlay"></div>
+                        <div class="menu-card-body">
+                            <p class="menu-card-tag">Main Course</p>
+                            <h3 class="menu-card-title">Chef's Signatures</h3>
+                            <p class="menu-card-desc">Bold, complex flavours from our executive chef — the heart of the Bistro Royal experience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-2">
+                    <div class="menu-card">
+                        <img src="img/slider3.jpeg" alt="Desserts">
+                        <div class="menu-card-overlay"></div>
+                        <div class="menu-card-body">
+                            <p class="menu-card-tag">Desserts</p>
+                            <h3 class="menu-card-title">Sweet Finale</h3>
+                            <p class="menu-card-desc">Indulgent creations that close your evening on an unforgettable, golden note.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 reveal">
+                <a href="#" class="btn-gold">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── EXPERIENCE ── -->
+    <section class="experience-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" style="color:#8B6914;">The Royal Experience</span>
+                <h2 class="section-title" style="color:var(--black);">Why Guests <em style="color:var(--gold);">Love Us</em></h2>
+                <div class="gold-divider" style="margin-top: 20px;">
+                    <span>✦</span>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6 reveal">
+                    <div class="exp-card">
+                        <div class="exp-icon"><i class="fa-solid fa-wine-glass text-primary"></i></div>
+                        <h4 class="exp-title">Curated Wine</h4>
+                        <p class="exp-desc">Over 200 labels from the world's finest vineyards, paired by our sommelier.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal reveal-delay-1">
+                    <div class="exp-card">
+                        <div class="exp-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h4 class="exp-title">Master Chefs</h4>
+                        <p class="exp-desc">Michelin-trained culinary artists dedicated to perfection in every plate.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal reveal-delay-2">
+                    <div class="exp-card">
+                        <div class="exp-icon"><i class="fa-solid fa-star text-warning"></i></div>
+                        <h4 class="exp-title">Royal Ambience</h4>
+                        <p class="exp-desc">An intimate setting designed to make every occasion feel extraordinary.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal reveal-delay-3">
+                    <div class="exp-card">
+                        <div class="exp-icon"><i class="fa-solid fa-apple-whole text-danger"></i></div>
+                        <h4 class="exp-title">Farm Fresh</h4>
+                        <p class="exp-desc">Locally sourced, seasonal ingredients at the peak of their natural flavour.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SIGNATURE ── -->
+    <section class="signature-section">
+        <div class="signature-inner">
+            <img src="img/img5.jpeg" alt="Signature Dish" class="signature-img">
+            <div class="signature-content reveal">
+                <span class="section-tag">Chef's Table</span>
+                <h2 class="section-title">The Dish That<br>Started <em>Everything</em></h2>
+                <p>Our legendary Royal Wagyu — aged 45 days, finished with truffle jus and gold leaf — is the dish that earned Bistro Royal its first award and the hearts of Dubai's most discerning diners.</p>
+                <a href="#" class="btn-gold" style="width: fit-content;">See Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Guest Voices</span>
+                <h2 class="section-title">What Our Guests <em>Say</em></h2>
+                <div class="gold-divider" style="margin-top: 20px;"><span>✦</span></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The most exceptional dining experience I've had in Dubai. Every single course was a masterpiece."</p>
+                        <div class="testimonial-name">Sarah Al-Maktoum</div>
+                        <div class="testimonial-role">Food Critic, Dubai Times</div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-1">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Bistro Royal is where we celebrate all our milestones. The ambience, food, and service are simply unmatched."</p>
+                        <div class="testimonial-name">James Whitmore</div>
+                        <div class="testimonial-role">Regular Guest since 2015</div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-2">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"A true gem. The chef's tasting menu is an extraordinary journey through flavour and texture."</p>
+                        <div class="testimonial-name">Priya Sharma</div>
+                        <div class="testimonial-role">Travel & Lifestyle Blogger</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── RESERVATION BANNER ── -->
+    <section class="reservation-banner">
+        <div class="container reveal">
+            <h2 class="section-title" style="color:var(--black);">Ready for a <em style="color:#8B6914;">Royal Evening?</em></h2>
+            <p>Reservations recommended · Open daily 12pm – 11pm</p>
+            <a href="#" class="btn-dark-reserve">Book Your Table</a>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="royal-footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="footer-brand">Bistro <span>Royal</span></div>
+                    <div class="footer-tagline">Fine Dining · Dubai, UAE</div>
+                    <p style="font-size:0.82rem; color:rgba(255,255,255,0.4); line-height:1.8; max-width:300px;">Where every meal is a celebration, every flavour tells a story, and every guest leaves with a memory.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">in</a>
+                        <a href="#" class="social-link">ig</a>
+                        <a href="#" class="social-link">fb</a>
+                        <a href="#" class="social-link">tw</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-heading">Navigation</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Menu</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-heading">Dining</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Fine Dining</a></li>
+                        <li><a href="#">Private Events</a></li>
+                        <li><a href="#">Chef's Table</a></li>
+                        <li><a href="#">Wine Cellar</a></li>
+                        <li><a href="#">Takeaway</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="footer-heading">Contact Us</div>
+                    <div class="footer-contact-item">
+                        <span><i class="fa-solid fa-location-dot text-light"></i></span>
+                        <span> Dubai,  UAE</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span><i class="fa-solid fa-phone text-primary"></i></span>
+                        <span>+971 4 88888</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span><i class="fa-solid fa-message text-success"></i></span>
+                        <span>hello@bistroroyal.ae</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span><i class="fa-solid fa-clock text-warning"></i></span>
+                        <span>Daily: 12:00pm – 11:00pm</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Bistro Royal. All rights reserved.</p>
+                <p>Crafted with ✦ in Dubai</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="Bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
